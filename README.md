@@ -1,5 +1,6 @@
 <div align="center">
-  <h2><img src="https://media.giphy.com/media/mGcNjsfWAjY5AEZNw6/giphy.gif" width="42" alt="Wave" /></h2>
+  <img src="https://media.giphy.com/media/mGcNjsfWAjY5AEZNw6/giphy.gif" width="42" alt="Wave" />
+  <br>
   <!-- Dynamic Typing Transition -->
   <a href="https://github.com/icyfire8"><img src="https://readme-typing-svg.demolab.com?font=Exo+2&size=23&duration=2800&pause=900&color=fb6b2b&center=true&vCenter=true&multiline=false&width=680&lines=Hi%2C+I'm+Ankit!;BTech+ECE+%40+IIIT+Allahabad;Full-Stack+Web+Development;Open+Source+Contributor;West+Bengal%2C+India+%F0%9F%87%AE%F0%9F%87%B3" alt="Typing SVG" /></a>
   <br />
